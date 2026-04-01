@@ -1,0 +1,58 @@
+.pageWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  padding: 4rem 0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.heroText p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.title {
+  font-size: clamp(2.8rem, 4vw, 4.8rem);
+  margin: 0.5rem 0 1rem;
+  line-height: 1.05;
+}
+
+.description {
+  max-width: 34rem;
+  margin-bottom: 2rem;
+}
+
+.heroImage {
+  display: flex;
+  justify-content: center;
+}
+
+.profileImage {
+  border-radius: 1.5rem;
+  object-fit: cover;
+  box-shadow: 0 25px 80px rgba(71, 112, 173, 0.25);
+}
+
+.skillsSection {
+  padding: 2.5rem 0;
+}
+
+.skillsSection h2 {
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
